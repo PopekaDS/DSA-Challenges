@@ -337,3 +337,4 @@
 | *  | 230. Kth Smallest Element in a BST | None | [None](https://github.com/PopekaDS) |
 | *  | 589. N-ary Tree Preorder Traversal | None | [None](https://github.com/PopekaDS) |
 | *  | 24. Swap Nodes in Pairs | None | [None](https://github.com/PopekaDS) |
+| *  | 143. Reorder List | None | [None](https://github.com/PopekaDS) |
